@@ -1,8 +1,9 @@
-
 from pathlib import Path
 from langchain_community.document_loaders import PyMuPDFLoader
 
-PDF_FOLDER = Path("data/documents")
+BASE_DIR = Path(__file__).resolve().parent.parent
+PDF_FOLDER = BASE_DIR / "data" / "documents"
+
 
 def load_documents():
     documents = []
@@ -10,7 +11,9 @@ def load_documents():
     pdf_files = list(PDF_FOLDER.glob("*.pdf"))
 
     if not pdf_files:
-        raise FileNotFoundError("No PDF files found in data/documents")
+        raise FileNotFoundError(
+            f"No PDF files found in {PDF_FOLDER}"
+        )
 
     for pdf_file in pdf_files:
         print(f"Loading: {pdf_file.name}")
