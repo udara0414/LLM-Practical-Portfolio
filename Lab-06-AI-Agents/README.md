@@ -96,3 +96,36 @@ This part focuses on integrating a Retrieval-Augmented Generation (RAG) system i
 
 ### Observation
 The RAG system processed 35 pages and created 54 text chunks. However, it could not find the attendance requirement in the available documents. This demonstrates the importance of using relevant and reliable knowledge sources.
+
+## Part D – AI Agent with Google Calendar
+
+### Overview
+This part focuses on integrating Google Calendar with a Python-based AI agent. The agent allows users to create calendar events and check their daily schedules using the Google Calendar API.
+
+### Features Implemented
+- Google Calendar Authentication using OAuth 2.0.
+- Create New Event – Creates calendar events with a title, date, start time, and end time.
+- Check Today's Schedule – Retrieves events scheduled for the current day.
+- Exit – Allows users to safely exit the agent.
+
+### Technologies Used
+- Python
+- Ollama
+- Google Calendar API
+- Google OAuth 2.0
+- Google API Python Client
+
+### Testing
+- Successfully connected the Python agent to Google Calendar.
+- Created an event named `PUSL3205 Calendar Agent Test`.
+- Successfully created an event for 1 December 2026, from 10:00 AM to 10:30 AM.
+- Tested the Today's Schedule feature.
+- Successfully exited the agent.
+
+### Screenshots
+- `calendar_event_created.png` – Successful Google Calendar event creation.
+- `calendar_schedule_test.png` – Today's Schedule test.
+- `calendar_agent_exit.png` – Agent exit confirmation.
+
+### Observation
+The Google Calendar integration successfully created an event in the user's Google Calendar. The schedule-checking feature also executed successfully and displayed that no events were scheduled for the current day.
