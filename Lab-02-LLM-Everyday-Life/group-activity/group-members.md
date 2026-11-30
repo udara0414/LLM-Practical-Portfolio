@@ -10,10 +10,10 @@ The Dehydrated Student
 
 | No. | Student Name | Student ID |
 |-----|--------------|------------|
-| 1 | K.U.R.Kaluarachchi| 35821 |
-| 2 | Member 2 | ID 2 |
-| 3 | Member 3 | ID 3 |
-| 4 | Member 4 | ID 4 |
+| 1 | Kaluarachchige Kaluarachchi| 10967090|
+| 2 | Pinnagodage Menadi | 10967094|
+| 3 | Ilekuttige Fernando |10967060|
+| 4 | Merinage STC| 10967058|
 
 ## Group Objective
 
