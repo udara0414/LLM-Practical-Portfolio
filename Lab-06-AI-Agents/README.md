@@ -63,3 +63,36 @@ Developed an AI agent with persistent memory using SQLite.
 ## Evidence – Screenshots
 
 The screenshots folder contains evidence of the practical implementation and testing of Parts A and B.
+
+## Part C – AI Agent with RAG
+
+### Overview
+This part focuses on integrating a Retrieval-Augmented Generation (RAG) system into an AI agent. The agent retrieves relevant information from a university knowledge base and uses it to answer user questions.
+
+### Tools Implemented
+- RAG Search – Retrieves relevant information from PDF documents.
+- Calculator – Performs mathematical calculations.
+- Memory Search – Retrieves previously stored user information.
+
+### Technologies Used
+- Python
+- Ollama (Llama 3.2:3B)
+- LangChain
+- ChromaDB
+- BM25 Retriever
+- PDF document processing
+
+### Testing
+- Successfully launched the RAG AI Agent.
+- Tested the RAG Search tool using an NSBM attendance question.
+- Tested the Calculator tool with `125 * 8`, which returned `1000`.
+- Tested the Memory Search tool, which retrieved the stored user name.
+
+### Screenshots
+- `rag_agent_start.png` – RAG Agent startup.
+- `rag_search_test.png` – RAG Search test.
+- `rag_calculator_test.png` – Calculator test.
+- `rag_memory_test.png` – Memory Search test.
+
+### Observation
+The RAG system processed 35 pages and created 54 text chunks. However, it could not find the attendance requirement in the available documents. This demonstrates the importance of using relevant and reliable knowledge sources.
