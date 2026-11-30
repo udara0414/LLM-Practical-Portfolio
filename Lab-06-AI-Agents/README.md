@@ -129,3 +129,37 @@ This part focuses on integrating Google Calendar with a Python-based AI agent. T
 
 ### Observation
 The Google Calendar integration successfully created an event in the user's Google Calendar. The schedule-checking feature also executed successfully and displayed that no events were scheduled for the current day.
+
+## Part E – AI Agent Workflow using n8n and Ollama
+
+### Overview
+This part focuses on building an AI agent workflow using n8n and Ollama. The workflow integrates a chat interface, an AI Agent, a local language model, and Google Calendar to automate calendar-related tasks.
+
+### Workflow Components
+- When Chat Message Received – Starts the workflow when a user sends a chat message.
+- AI Agent – Processes user requests and decides which tools to use.
+- Ollama Chat Model – Provides local language model capabilities.
+- Create an Event in Google Calendar – Creates calendar events.
+- Get Many Events in Google Calendar – Retrieves calendar events.
+
+### Technologies Used
+- n8n
+- Ollama
+- Google Calendar API
+- Docker
+- AI Agents
+- Workflow Automation
+
+### Testing
+- Successfully created the n8n workflow.
+- Connected the AI Agent with the Ollama Chat Model.
+- Integrated Google Calendar event creation.
+- Integrated Google Calendar event retrieval.
+- Tested the workflow using the n8n chat interface.
+
+### Screenshots
+- `n8n_workflow_overview.png` – Complete n8n workflow structure.
+- Additional screenshots – AI Agent execution and Google Calendar integration tests.
+
+### Observation
+The workflow demonstrates how an AI agent can interact with external tools through n8n. It combines a local language model with Google Calendar integration to support automated calendar operations.
