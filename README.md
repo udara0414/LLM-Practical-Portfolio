@@ -142,6 +142,17 @@ LLM-Practical-Portfolio/
 │
 ├── Lab-05-RAG-Pipeline/
 │   ├── README.md
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── src/
+│   │   ├── README.md
+│   │   ├── chatbot.py
+│   │   ├── chunking.py
+│   │   ├── embeddings.py
+│   │   ├── loader.py
+│   │   ├── retriever.py
+│   │   ├── upload_loader.py
+│   │   └── vectorstore.py
 │   ├── notebooks/
 │   └── screenshots/
 │
