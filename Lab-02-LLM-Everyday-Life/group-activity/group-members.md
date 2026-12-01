@@ -4,7 +4,7 @@
 PUSL 3205 – Large Language Models and Generative AI
 
 ## Group Challenge
-The Dehydrated Student
+Hydrate & Thrive – Smart Hydration for Students
 
 ## Group Members
 
