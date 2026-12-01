@@ -88,15 +88,11 @@ After completing this laboratory, I gained practical experience in:
 
 - Python
 - Pandas
-- NumPy
-- NLTK
 - Scikit-learn
 - Matplotlib
 - Seaborn
 - VS Code
 
-## 7. AI Assistance Declaration
 
-AI tools were used for technical guidance, learning support, and debugging assistance during this laboratory activity. The implementation and results were reviewed and understood by the student.
 
  
