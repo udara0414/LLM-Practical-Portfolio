@@ -86,6 +86,3 @@ Lab-04-Fine-Tune/
 
 Screenshots of the fine-tuning implementation, GPU environment, training process, and evaluation results are available in the `screenshots/` folder.
 
-## Status
-
-Completed
