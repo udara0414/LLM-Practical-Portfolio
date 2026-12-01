@@ -73,10 +73,19 @@ These results demonstrate domain adaptation through fine-tuning, while highlight
 
 ## Project Structure
 
-- `notebooks/` – Fine-tuning implementation.
-- `screenshots/` – Practical implementation evidence.
+```text
+Lab-04-Fine-Tune/
+├── README.md
+├── notebooks/
+│   └── Lab_04_Fine_Tuning_LoRA_QLoRA.ipynb
+└── screenshots/
+    └── Practical implementation screenshots
+```
+
+## Practical Evidence
+
+Screenshots of the fine-tuning implementation, GPU environment, training process, and evaluation results are available in the `screenshots/` folder.
 
 ## Status
 
 Completed
-
