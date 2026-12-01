@@ -26,6 +26,15 @@ The system allows users to ask questions from PDF documents and receive answers 
 - PDF document upload
 - Interactive Streamlit chatbot
 
+  ## Retrieval Configuration
+
+- Retrieval Method: Hybrid Search
+- Vector Retrieval: ChromaDB
+- Keyword Retrieval: BM25
+- Retrieval Top-K: 10
+- Language Model: Llama 3.2 (3B)
+- Embedding Model: Qwen3-Embedding (0.6B)
+
 ## Project Structure
 
 - `src/` – Python source code modules
