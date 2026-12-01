@@ -16,18 +16,14 @@ It documents the practical activities, implementations, experiments, results, sc
 
 The portfolio demonstrates my understanding of Machine Learning, Natural Language Processing, Large Language Models, Transformer architectures, Fine-Tuning, Retrieval-Augmented Generation (RAG), and AI Agents through practical exercises and projects.
 
-## Laboratory Activities
-
-The following table provides an overview of the laboratory activities included in this portfolio.
-
 | Laboratory | Topic | Status |
 |---|---|---|
 | Lab 01 | Machine Learning – Sentiment Analysis | Completed |
-| Lab 02 | LLMs in Everyday Life | In Progress |
+| Lab 02 | LLMs in Everyday Life | Completed |
 | Lab 03 | Tiny Transformer | Completed |
-| Lab 04 | Fine-Tuning | Upcoming |
-| Lab 05 | RAG Pipeline | Upcoming |
-| Lab 06 | AI Agents | Upcoming |
+| Lab 04 | Fine-Tuning | Completed |
+| Lab 05 | RAG Pipeline | Completed |
+| Lab 06 | AI Agents | Completed |
 
 ## Laboratory Documentation
 
@@ -43,7 +39,7 @@ This laboratory activity focuses on applying Machine Learning techniques to a se
 
 **Technologies:** Python, Pandas, Scikit-learn, NLTK, Matplotlib, Seaborn.
 
-[View Lab 01 Documentation](Lab-01-Machine-Learning/README.md)
+[View AI Agents Documentation](Lab-06-AI-Agents/README.md)
 
 ### Lab 02 – AI in Everyday Challenges
 
@@ -164,13 +160,15 @@ The following technologies and tools are used or explored throughout the practic
 - **Programming:** Python
 - **Data Processing:** Pandas, NumPy
 - **Machine Learning:** Scikit-learn
-- **Natural Language Processing:** NLTK
+- **Natural Language Processing:** NLTK, Sentence Transformers
 - **Deep Learning:** PyTorch
+- **LLM Development:** Hugging Face Transformers, PEFT, TRL
+- **RAG:** LangChain, ChromaDB, BM25
+- **AI Agents:** LangGraph, Ollama, Google Calendar API
 - **Data Visualization:** Matplotlib, Seaborn
-- **Generative AI:** Large Language Models
-- **Development Tools:** VS Code, Jupyter Notebook
+- **Interactive Applications:** Gradio, Streamlit
+- **Development Tools:** VS Code, Jupyter Notebook, Google Colab
 - **Version Control:** Git and GitHub
-- **Interactive Applications:** Gradio
 
 Additional technologies may be introduced as the laboratory activities progress.
 
