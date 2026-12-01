@@ -80,6 +80,12 @@ The final model achieved:
 - Validation Loss: 1.5435
 - Validation Perplexity: 4.6636
 
+├── results/
+│   ├── README.md
+│   ├── loss_curve.png
+│   ├── training_history.csv
+│   └── gradio-demo.png.png
+
 The experiments showed improved validation performance when the number of transformer layers and attention heads was increased.
 
 See the `results/` folder for the training loss graph and training history.
@@ -87,6 +93,7 @@ See the `results/` folder for the training loss graph and training history.
 ## Interactive Demo
 A Gradio interface was developed to allow users to enter a starting prompt and generate text using the trained Transformer model.
 ![Gradio Interface Demo](Lab-03-Tiny-Transformer/results/gradio-demo.png.png)
+
 ## Project Structure
 ```text
 Lab-03-Tiny-Transformer/
