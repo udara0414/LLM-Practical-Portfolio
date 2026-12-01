@@ -113,56 +113,39 @@ LLM-Practical-Portfolio/
 ├── README.md
 │
 ├── Lab-01-Machine-Learning/
-│   ├── README.md
-│   ├── sentiment_analysis.py
-│   ├── requirements.txt
-│   ├── data/
-│   └── screenshots/
+│ ├── README.md
+│ ├── notebook/
+│ └── screenshots/
 │
 ├── Lab-02-LLM-Everyday-Life/
-│   ├── README.md
-│   ├── group-activity/
-│   │   ├── README.md
-│   │   ├── group-members.md
-│   │   ├── activity-outcomes.md
-│   │   ├── discussion-summary.md
-│   │   └── Group4_Product_Proposal.pdf
-│   └── screenshots/
-│       └── README.md
+│ ├── README.md
+│ ├── group-activity/
+│ │ ├── group-members.md
+│ │ ├── activity-outcomes.md
+│ │ └── discussion-summary.md
+│ └── screenshots/
 │
 ├── Lab-03-Tiny-Transformer/
-│   ├── README.md
-│   ├── notebooks/
-│   └── results/
+│ ├── README.md
+│ ├── notebooks/
+│ └── results/
 │
 ├── Lab-04-Fine-Tune/
-│   ├── README.md
-│   ├── notebooks/
-│   └── screenshots/
+│ ├── README.md
+│ ├── notebooks/
+│ └── screenshots/
 │
 ├── Lab-05-RAG-Pipeline/
-│   ├── README.md
-│   ├── app.py
-│   ├── requirements.txt
-│   ├── src/
-│   │   ├── README.md
-│   │   ├── chatbot.py
-│   │   ├── chunking.py
-│   │   ├── embeddings.py
-│   │   ├── loader.py
-│   │   ├── retriever.py
-│   │   ├── upload_loader.py
-│   │   └── vectorstore.py
-│   ├── notebooks/
-│   └── screenshots/
-│
+│ ├── README.md
+│ ├── notebooks/
+│ └── screenshots/
+│ 
 ├── Lab-06-AI-Agents/
-│   ├── README.md
-│   ├── notebooks/
-│   └── screenshots/
+│ ├── README.md
+│ ├── notebooks/
+│ └── screenshots/
 │
 └── Final-Reflection.md
-```
 
 ## Technologies and Tools
 
