@@ -64,6 +64,16 @@ Developed an AI agent with persistent memory using SQLite.
 
 The screenshots folder contains evidence of the practical implementation and testing of Parts A and B.
 
+### Part A – Basic AI Agent with Tools
+- `basic_agent_tools.png` – Testing the six implemented tools.
+
+### Part B – AI Agent with Memory
+- `agent_memory_save.png` – Saving user information.
+- `agent_memory_search.png` – Retrieving stored information.
+- `agent_memory_persistence.png` – Testing memory persistence after restarting the agent.
+
+
+
 ## Part C – AI Agent with RAG
 
 ### Overview
@@ -124,7 +134,7 @@ This part focuses on integrating Google Calendar with a Python-based AI agent. T
 
 ### Screenshots
 - `calendar_event_created.png` – Successful Google Calendar event creation.
-- `calendar_schedule_test.png` – Today's Schedule test.
+- `calendar_schedule_test.png` – Testing the daily schedule retrieval.
 - `calendar_agent_exit.png` – Agent exit confirmation.
 
 ### Observation
